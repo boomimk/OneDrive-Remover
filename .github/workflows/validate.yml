@@ -1,0 +1,20 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run repository checks (Windows PowerShell 5.1)
+        shell: powershell
+        run: .\tests\Test-Script.ps1

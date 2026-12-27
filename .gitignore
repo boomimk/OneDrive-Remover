@@ -1,0 +1,13 @@
+# Local logs and temp output
+*.log
+*.tmp
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
